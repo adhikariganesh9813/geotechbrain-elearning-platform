@@ -33,25 +33,24 @@ An e-learning platform for engineers preparing for the **PE Civil – Geotechnic
 ## System architecture
 
 ```mermaid
-flowchart LR
-    U["Student / Admin<br/>(browser)"] -->|HTTPS| MW
+flowchart TB
+    U["Student / Admin (browser)"] -->|HTTPS| MW
 
-    subgraph APP["Express 5 server (Node.js)"]
-        direction TB
-        MW["Middleware<br/>Helmet · CORS · rate limits<br/>sessions · auth + plan gate"]
-        FE["Static frontend<br/>HTML / CSS / JS"]
-        R["Routes<br/>auth · quiz · practice · attempts<br/>content · billing · account · admin"]
+    subgraph APP["Express 5 server · Node.js"]
+        MW["Middleware: Helmet · CORS · rate limits · sessions · auth + plan gate"]
+        FE["Static frontend: HTML / CSS / JS"]
+        R["Routes: auth · quiz · practice · attempts · content · billing · account · admin"]
         C["Controllers"]
-        S["Services<br/>plans · sessions · schema · export · email · Stripe"]
-        M["Models<br/>questions · quizzes · practice · plans"]
+        S["Services: plans · sessions · schema · export · email · Stripe"]
+        M["Models: questions · quizzes · practice · plans"]
         MW --> FE
         MW --> R --> C --> S --> M
     end
 
-    M --> DB[("MySQL<br/>app data + sessions")]
-    S --> STRIPE["Stripe<br/>Checkout + webhooks"]
-    S --> MAIL["Brevo<br/>email OTP"]
-    S --> PDF["Playwright / PDFKit<br/>+ KaTeX exports"]
+    M --> DB[("MySQL: app data + sessions")]
+    S --> STRIPE["Stripe Checkout + webhooks"]
+    S --> MAIL["Brevo email OTP"]
+    S --> PDF["Playwright / PDFKit + KaTeX exports"]
     STRIPE -. "payment webhook" .-> MW
 ```
 
