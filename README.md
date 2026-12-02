@@ -6,6 +6,16 @@
 
 ---
 
+## Screenshots
+
+<p align="center">
+  <img src="https://www.geotechbrain.com/images/optimized/platform-hero-preview.jpg?v=20260822-image-optimization" alt="GeoTechBrain dashboard and study workspace" width="100%"/>
+</p>
+
+| Full-length timed CBT test | Practice by topic |
+|---|---|
+| <img src="https://www.geotechbrain.com/images/optimized/platform-full-length-cbt-test.jpg?v=20260822-image-optimization" alt="Timed CBT test workspace with question navigation and reference panel"/> | <img src="https://www.geotechbrain.com/images/optimized/platform-practice-by-topic.jpg?v=20260822-image-optimization" alt="Practice mode with topic progress cards"/> |
+
 ## What it does
 
 An e-learning platform for engineers preparing for the **PE Civil – Geotechnical** licensing exam.
